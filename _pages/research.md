@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 ---
 
-#### Paper
+#### Paper 
 0.  **test** [link](https://adam-lund.github.io/assets/number_of_tests.jpg)
 0. **Lund, A.**, S. W. Mogensen, and N. R. Hansen (2022). *Soft Maximin Estimation for Heterogeneous Data*. [Scandinavian Journal of Statistics](https://doi.org/10.1111/sjos.12580). [arXiv](https://arxiv.org/pdf/1805.02407.pdf).
 0. **Lund, A.** and N. R. Hansen (2019). *Sparse Network Estimation for Dynamical Spatio-temporal Array Models*. [Journal of Multivariate Analysis](https://www.sciencedirect.com/science/article/pii/S0047259X18305554). [arXiv](https://arxiv.org/pdf/1802.08982.pdf).
